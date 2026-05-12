@@ -1,0 +1,9 @@
+fastapi==0.128.0
+uvicorn==0.30.1
+apscheduler==3.10.4
+requests==2.32.3
+python-dotenv==1.0.1
+loguru==0.7.2
+playwright==1.45.0
+rich==13.7.1
+python-multipart==0.0.9
